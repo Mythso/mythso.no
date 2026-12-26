@@ -94,6 +94,8 @@ _15. oktober 2026: la til `trendunpacked/privacy/` — egen personvernside for T
 
 _26. desember 2026: ny tekst i `vane/privacy/` (LinkedIn-innlogging via server, tillatelser) og ny side `vane/AccountDelete/`, som Google Play krever for apper med konto._
 
+_26. desember 2026: ny side `vane/TermsOfUse/` med vilkår for bruk på norsk og engelsk, til Google Play._
+
 _15. oktober 2026 (samme dag, oppfølging): la til `trendunpacked/` som egen hjemmeside (`Application home page`) for samme OAuth-integrasjon — Google krever at hjemmesiden tydelig beskriver appens funksjon og lenker til personvernerklæringen; den generelle forsiden (`mythso.no`) er en personlig portefølje og dekket ikke det kravet._
 
 _22. oktober 2026: la til `garasjeportalen/` — case-side for GarasjePortalen etter at utviklingen ble stoppet (styret i borettslaget valgte en enklere løsning). Skjermbilder i `garasjeportalen/img/` er tatt fra en lokal kopi med fiktive testdata. Prosjektkortet på forsiden lenker nå til case-siden i stedet for htgp.no._

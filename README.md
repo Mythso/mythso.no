@@ -18,6 +18,7 @@ mythso.no/
 ├── common.js              # Delt header/footer, injiseres av alle sider via renderChrome()
 ├── profile.jpg              # Profilbilde
 ├── CV_2026.pdf                # Nedlastbar CV
+├── logo.png                    # Mythso-logo (1024 x 1024)
 ├── favicon.svg / safari-pinned-tab.svg
 ├── CNAME                        # GitHub Pages custom domain-fil (inneholder "mythso.no")
 ├── Gravid_App/, statistikk/, garasjeportalen/  # Statiske undersider for enkeltprosjekter

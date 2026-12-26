@@ -45,56 +45,131 @@
 <body>
   <main class="wrap">
     <article class="card">
-      <span class="pill">TryggNett</span>
+      <span class="pill">TryggNett</span> <a class="pill" href="#en">English</a>
       <h1>Personvernerklæring</h1>
-      <p class="updated">Sist oppdatert: 31. august 2026</p>
+      <p class="updated">Sist oppdatert: 26. desember 2026</p>
 
-      <p>TryggNett er en nettleser-app for Android som kun tillater navigasjon til godkjente nettsteder. Denne siden forklarer hvilke personopplysninger appen samler inn, hvorfor, og hvilke rettigheter du har.</p>
+      <p>TryggNett er en nettleser for Android som bare åpner godkjente nettsteder. Her står det hvilke opplysninger appen (no.mythso.TryggNett) behandler, hvorfor, og hvilke rettigheter du har.</p>
+      <p><strong>Behandlingsansvarlig:</strong> DATA SOLENG, org.nr. 938 320 357, Åmothellinga 42, 1389 Heggedal. E-post: <a href="mailto:thosol@mythso.no">thosol@mythso.no</a>. DATA SOLENG er enkeltpersonforetaket til Thomas Myklebust Soleng, som står bak <a href="/">mythso.no</a>.</p>
 
-      <p><strong>Behandlingsansvarlig:</strong> Thomas Myklebust Soleng, utvikler av TryggNett (<a href="/">mythso.no</a>).</p>
-
-      <h2>Hvilke opplysninger samler vi inn</h2>
+      <h2>Når du bruker appen</h2>
+      <p>Dette gjelder også når du ikke er logget inn:</p>
       <table>
-        <tr><th>Opplysning</th><th>Beskrivelse</th></tr>
-        <tr><td>Konto</td><td>E-postadresse fra Google-innlogging, brukt til å identifisere kontoen din.</td></tr>
-        <tr><td>Favoritter</td><td>Nettadresser du har lagret som favoritter, synkronisert til vår database (Firebase) slik at de følger deg mellom enheter.</td></tr>
-        <tr><td>Nettleserhistorikk</td><td>Lagres kun lokalt på enheten. Kan slås av i innstillinger. Sendes ikke til oss.</td></tr>
-        <tr><td>Bruksstatistikk</td><td>Enkel logg over hvilke handlinger som utføres i appen (f.eks. besøkte kategorier), koblet til kontoen din, brukt til å forbedre appen.</td></tr>
-        <tr><td>Foresatt-kobling</td><td>Dersom kontoen kobles til en foresatt: foresattes e-post og en kobling mellom de to kontoene, samt forespørsler om godkjenning av nye nettsteder.</td></tr>
-        <tr><td>Support-henvendelser</td><td>Emne, e-post og meldingstekst du selv skriver inn når du kontakter support i appen.</td></tr>
-        <tr><td>Ønsker til Pro-funksjoner</td><td>Avkrysninger for hvilke premiumfunksjoner du er interessert i, dersom du fyller ut dette.</td></tr>
-        <tr><td>Anonym klient-ID</td><td>En tilfeldig generert ID (ikke koblet til deg som person) brukt når du foreslår nye nettsteder for godkjenning.</td></tr>
-        <tr><td>Abonnement</td><td>Betaling og abonnement håndteres av Google Play. Vi lagrer ikke kortopplysninger selv.</td></tr>
-        <tr><td>Posisjon</td><td>Appen ber om posisjonstillatelse kun for at nettsteder du besøker i appen selv kan be om dette (f.eks. kart-tjenester). Vi lagrer ikke posisjonen din.</td></tr>
+        <tr><th>Opplysning</th><th>Hva og hvorfor</th><th>Grunnlag</th></tr>
+        <tr><td>Anonym bruker-ID</td><td>Lages første gang du åpner appen, slik at den kan lagre dataene dine i Firebase.</td><td>Avtale</td></tr>
+        <tr><td>Favoritter</td><td>Adressene du lagrer, kopieres til Firebase.</td><td>Avtale</td></tr>
+        <tr><td>Ukjente nettsteder</td><td>Når du prøver å åpne en side vi ikke kjenner, sendes domenet (for eksempel «eksempel.no») automatisk til oss med en tilfeldig ID. Vi bruker det til å vurdere siden. Resten av adressen sendes ikke.</td><td>Berettiget interesse i å holde listen oppdatert og hindre misbruk</td></tr>
+        <tr><td>Bruksstatistikk</td><td>Handlinger i appen, for eksempel at du åpner en ny fane eller lagrer en favoritt. Firebase Analytics registrerer også en app-ID, skjermbilder i appen, økter, abonnementskjøp og omtrentlig område ut fra en maskert IP-adresse. Vi bruker det til å forbedre appen.</td><td>Berettiget interesse i å forbedre appen</td></tr>
+        <tr><td>Nettstedikoner</td><td>Appen henter ikonene til favoritter, faner og historikk fra Google. Google får da domenet og IP-adressen din.</td><td>Berettiget interesse i å vise ikonene</td></tr>
+        <tr><td>Abonnement</td><td>Google Play håndterer betalingen. Appen sjekker om du har et aktivt abonnement. Vi får ikke kortopplysningene dine.</td><td>Avtale</td></tr>
       </table>
 
-      <h2>Hvorfor vi samler inn opplysningene</h2>
+      <h2>Når du logger inn eller tar kontakt</h2>
+      <table>
+        <tr><th>Opplysning</th><th>Hva og hvorfor</th><th>Grunnlag</th></tr>
+        <tr><td>Konto</td><td>Navn og e-postadresse fra Google-kontoen din, brukt til innlogging.</td><td>Avtale</td></tr>
+        <tr><td>Foresatt-kobling</td><td>Hvis du kobler til en foresatt: foresattes e-postadresse, koblingen mellom kontoene, navnet ditt og domenene du ber om tilgang til. Foresatte ser navnet og domenet i forespørselen.</td><td>Avtale</td></tr>
+        <tr><td>Support</td><td>E-postadressen og meldingen du skriver til oss.</td><td>Berettiget interesse i å svare deg</td></tr>
+        <tr><td>Ønsker til nye funksjoner</td><td>Funksjonene du krysser av for i Innstillinger.</td><td>Berettiget interesse i å prioritere riktig</td></tr>
+      </table>
+
+      <h2>Det som blir på enheten</h2>
+      <p>Historikk og åpne faner lagres bare på enheten, og vi får dem ikke. Fra versjon 1.2.4 er de heller ikke med i sikkerhetskopien i skyen. Du kan slå av og slette historikken i appen.</p>
+      <p>Unntakene er domenene til ukjente sider og ikonene, som er beskrevet over.</p>
+
+      <h2>Posisjon</h2>
+      <p>Appen ber bare om posisjon når et nettsted du besøker, vil bruke den, for eksempel et kart. Posisjonen går til nettstedet. Vi mottar eller lagrer den ikke.</p>
+
+      <h2>Hvem som får opplysningene</h2>
+      <p>Vi selger ikke opplysninger, og appen viser ingen egne annonser. Appen bruker ikke annonserings-ID fra versjon 1.2.4. Disse leverandørene behandler data for oss:</p>
       <ul>
-        <li>For å levere kjernefunksjonen: trygg nettlesing med godkjente nettsteder</li>
-        <li>For å synkronisere favoritter og innstillinger mellom enheter</li>
-        <li>For å muliggjøre foresatt-kobling og godkjenning av nye nettsteder</li>
-        <li>For å kunne svare på support-henvendelser</li>
-        <li>For å håndtere betalt abonnement via Google Play</li>
-        <li>For grunnleggende bruksstatistikk (Firebase Analytics) for å forstå og forbedre appen</li>
+        <li><strong>Google (Firebase):</strong> innlogging, lagring og statistikk</li>
+        <li><strong>Railway:</strong> drift av tjenesten som vurderer nettsteder</li>
       </ul>
+      <p>Google er selv ansvarlig for det Google Play og ikontjenesten behandler. Nettstedene du besøker, har egne personvernregler.</p>
+      <p>Leverandørene kan behandle data utenfor EØS, blant annet i USA. Da brukes overføringsgrunnlag som EU–US Data Privacy Framework eller EUs standardkontrakter.</p>
 
-      <h2>Hvor lagres opplysningene</h2>
-      <p>Data lagres hos Firebase (Google), som fungerer som databehandler for TryggNett. Google Play håndterer betaling for abonnement. Vi selger ikke opplysningene dine videre, og appen viser ingen annonser.</p>
+      <h2>Hvor lenge vi lagrer</h2>
+      <p>Kontoen, favorittene, bruksstatistikken på kontoen og foresatt-koblinger lagres til du sletter kontoen. Statistikk i Firebase Analytics som er knyttet til app-ID-en, lagres i høyst 14 måneder. Domener til vurdering lagres så lenge vi trenger dem til listen.</p>
+      <p>Har du brukt appen uten konto, kan du be oss slette dataene på <a href="mailto:thosol@mythso.no">thosol@mythso.no</a> eller via support i appen. Gjør det før du avinstallerer appen, ellers kan det være umulig å finne dataene dine.</p>
 
-      <h2>Hvor lenge lagrer vi opplysningene</h2>
-      <p>Så lenge kontoen din er aktiv. Sletter du kontoen (se under), fjernes opplysningene permanent innen kort tid.</p>
+      <h2>Slette kontoen</h2>
+      <p>Du kan slette kontoen i appen (Innstillinger → Slett konto) eller på nettsiden vår, også uten appen. Abonnement må du si opp i Google Play.</p>
+      <p><a class="btn" href="/TryggNett/AccountDelete">Slett konto →</a></p>
 
-      <h2>Dine rettigheter</h2>
-      <p>Du kan når som helst be om innsyn i, retting av, eller sletting av opplysningene dine.</p>
-      <p>For å <strong>slette kontoen og alle tilhørende data permanent</strong>, kan du bruke siden vår for kontosletting:</p>
-      <a class="btn" href="/TryggNett/AccountDelete">Slett konto →</a>
-      <p style="margin-top:18px">For andre personvern-spørsmål, innsyn eller retting: bruk <strong>Kontakt support</strong> i appen (Innstillinger → Support).</p>
+      <h2>Rettighetene dine</h2>
+      <p>Du kan be om innsyn, retting, sletting, begrensning og en kopi av opplysningene dine. Du kan også protestere mot behandling som bygger på berettiget interesse. Skriv til <a href="mailto:thosol@mythso.no">thosol@mythso.no</a>, så svarer vi innen en måned.</p>
+      <p>Mener du at vi bryter reglene, kan du klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
 
-      <h2>Mindreårige og foresatte</h2>
-      <p>TryggNett er laget for at foresatte skal kunne følge opp og godkjenne nettsteder for barn/unge som bruker appen. Foresatte som kobler til en konto får tilgang til å godkjenne eller avslå forespørsler om nye nettsteder for den kontoen.</p>
+      <h2>Barn og unge</h2>
+      <p>Appen er beregnet på brukere fra 13 år. En foresatt som kobles til en konto, kan godkjenne eller avslå forespørsler om nye nettsteder. Foresatte kan kontakte oss for å få innsyn i eller slette opplysninger om barnet.</p>
 
       <h2>Endringer</h2>
-      <p>Vi kan oppdatere denne personvernerklæringen ved behov. Vesentlige endringer vil bli reflektert med ny "sist oppdatert"-dato øverst på siden.</p>
+      <p>Når erklæringen endres, oppdaterer vi siden og datoen øverst. Viktige endringer varsler vi om i appen.</p>
+    </article>
+
+    <article class="card" lang="en" id="en">
+      <span class="pill">English</span>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 26 December 2026</p>
+
+      <p>TryggNett is a browser for Android that only opens approved websites. This page explains which data the app (no.mythso.TryggNett) processes, why, and which rights you have.</p>
+      <p><strong>Data controller:</strong> DATA SOLENG, Norwegian org. no. 938 320 357, Åmothellinga 42, 1389 Heggedal, Norway. Email: <a href="mailto:thosol@mythso.no">thosol@mythso.no</a>. DATA SOLENG is the sole proprietorship of Thomas Myklebust Soleng, who runs <a href="/">mythso.no</a>.</p>
+
+      <h2>When you use the app</h2>
+      <p>This also applies when you are not signed in:</p>
+      <table>
+        <tr><th>Data</th><th>What and why</th><th>Legal basis</th></tr>
+        <tr><td>Anonymous user ID</td><td>Created the first time you open the app, so that it can store your data in Firebase.</td><td>Contract</td></tr>
+        <tr><td>Favorites</td><td>The addresses you save are copied to Firebase.</td><td>Contract</td></tr>
+        <tr><td>Unknown websites</td><td>When you try to open a site we do not know, the domain (for example "example.com") is sent to us automatically with a random ID. We use it to review the site. The rest of the address is not sent.</td><td>Legitimate interest in keeping the list up to date and preventing abuse</td></tr>
+        <tr><td>Usage statistics</td><td>Actions in the app, such as opening a new tab or saving a favorite. Firebase Analytics also records an app ID, screens in the app, sessions, subscription purchases and an approximate area based on a masked IP address. We use it to improve the app.</td><td>Legitimate interest in improving the app</td></tr>
+        <tr><td>Website icons</td><td>The app gets the icons for favorites, tabs and history from Google. Google then receives the domain and your IP address.</td><td>Legitimate interest in showing the icons</td></tr>
+        <tr><td>Subscription</td><td>Google Play handles the payment. The app checks whether you have an active subscription. We do not receive your card details.</td><td>Contract</td></tr>
+      </table>
+
+      <h2>When you sign in or contact us</h2>
+      <table>
+        <tr><th>Data</th><th>What and why</th><th>Legal basis</th></tr>
+        <tr><td>Account</td><td>Name and email address from your Google account, used to sign you in.</td><td>Contract</td></tr>
+        <tr><td>Guardian link</td><td>If you link to a guardian: the guardian's email address, the link between the accounts, your name and the domains you ask to open. The guardian sees the name and the domain in the request.</td><td>Contract</td></tr>
+        <tr><td>Support</td><td>The email address and message you write to us.</td><td>Legitimate interest in answering you</td></tr>
+        <tr><td>Wishes for new features</td><td>The features you tick in Settings.</td><td>Legitimate interest in setting the right priorities</td></tr>
+      </table>
+
+      <h2>What stays on your device</h2>
+      <p>History and open tabs are stored only on the device, and we do not receive them. From version 1.2.4 they are also left out of cloud backup. You can turn off and delete the history in the app.</p>
+      <p>The exceptions are the domains of unknown sites and the icons, described above.</p>
+
+      <h2>Location</h2>
+      <p>The app only asks for your location when a website you visit wants to use it, for example a map. The location goes to the website. We do not receive or store it.</p>
+
+      <h2>Who receives the data</h2>
+      <p>We do not sell data, and the app shows no ads of its own. The app does not use the advertising ID from version 1.2.4. These providers process data for us:</p>
+      <ul>
+        <li><strong>Google (Firebase):</strong> sign-in, storage and statistics</li>
+        <li><strong>Railway:</strong> hosting of the service that reviews websites</li>
+      </ul>
+      <p>Google is itself responsible for what Google Play and the icon service process. The websites you visit have their own privacy policies.</p>
+      <p>The providers may process data outside the EEA, including in the USA. Transfers then rely on the EU–US Data Privacy Framework or the EU standard contractual clauses.</p>
+
+      <h2>How long we keep it</h2>
+      <p>Your account, favorites, usage statistics on the account and guardian links are kept until you delete the account. Statistics in Firebase Analytics tied to the app ID are kept for up to 14 months. Domains for review are kept for as long as we need them for the list.</p>
+      <p>If you have used the app without an account, you can ask us to delete the data at <a href="mailto:thosol@mythso.no">thosol@mythso.no</a> or through support in the app. Do this before you uninstall the app, or it may be impossible to find your data.</p>
+
+      <h2>Deleting your account</h2>
+      <p>You can delete the account in the app (Settings → Delete account) or on our web page, also without the app. You must cancel a subscription in Google Play.</p>
+      <p><a class="btn" href="/TryggNett/AccountDelete">Delete account →</a></p>
+
+      <h2>Your rights</h2>
+      <p>You can ask for access, correction, deletion, restriction and a copy of your data. You can also object to processing based on legitimate interest. Write to <a href="mailto:thosol@mythso.no">thosol@mythso.no</a> and we will reply within one month.</p>
+      <p>If you think we break the rules, you can complain to the Norwegian Data Protection Authority, <a href="https://www.datatilsynet.no">Datatilsynet</a>, or the authority where you live.</p>
+
+      <h2>Children and young people</h2>
+      <p>The app is intended for users aged 13 and over. A guardian linked to an account can approve or decline requests for new websites. Guardians can contact us to see or delete data about their child.</p>
+
+      <h2>Changes</h2>
+      <p>When this policy changes, we update this page and the date at the top. We announce important changes in the app.</p>
     </article>
   </main>
 

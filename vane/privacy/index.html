@@ -34,6 +34,9 @@
     ul{padding-left:1.2em}
     .pill{display:inline-block;padding:4px 10px;border:1px solid var(--border);border-radius:999px;font-size:13px;color:var(--muted);margin-bottom:8px}
     a{color:var(--brand)}
+    .table{overflow-x:auto}
+    table{border-collapse:collapse;width:100%;margin:1em 0;font-size:15px}
+    th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border);line-height:1.5}
   </style>
 
   <script src="/config.js"></script>
@@ -44,52 +47,121 @@
     <article class="card">
       <span class="pill">Vane</span>
       <h1>Personvernerklæring</h1>
-      <p class="updated">Sist oppdatert: 6. oktober 2026</p>
+      <p class="updated">Sist oppdatert: 26. desember 2026</p>
 
-      <p>Vane («vi», «oss» eller «appen») er forpliktet til å beskytte ditt personvern. Denne personvernerklæringen forklarer hvordan opplysninger behandles når du bruker Android-applikasjonen <strong>Vane</strong>.</p>
-
-      <p><strong>Behandlingsansvarlig:</strong> Thomas Myklebust Soleng, utvikler av Vane (<a href="/">mythso.no</a>).</p>
-
-      <h2>1. Lokal-først prinsipp</h2>
-      <p>Vane er bygget på et lokal-først prinsipp. Dette betyr:</p>
-      <ul>
-        <li><strong>Ingen hemmelig datasamling:</strong> Appåpninger, vaner, pauser, skjermtid og personlige preferanser lagres 100 % lokalt på din Android-enhet i appens egne beskyttede minne (SharedPreferences).</li>
-        <li><strong>Ingen ekstern sporing:</strong> Vi selger, sporer eller deler aldri dine personopplysninger eller app-bruk med tredjeparter.</li>
-      </ul>
-
-      <h2>2. LinkedIn-integrasjon &amp; autentisering</h2>
-      <p>Dersom du velger å koble til din LinkedIn-konto i Vane:</p>
-      <ul>
-        <li><strong>Hensikt:</strong> Integrasjonen brukes utelukkende til å verifisere din identitet og vise ditt navn, stillingstittel og vanestreak på den frivillige LinkedIn-topplisten i appen.</li>
-        <li><strong>Hva vi henter:</strong> Med ditt eksplisitte samtykke henter vi kun offentlige profildata (openid, profile, email) fra LinkedIn sitt offisielle OpenID Connect API.</li>
-        <li><strong>Passord &amp; tilgang:</strong> Vi ser eller lagrer aldri ditt LinkedIn-passord. Innloggingen skjer 100 % trygt på LinkedIn sin offisielle autorisasjonsside.</li>
-        <li><strong>Frakobling:</strong> Du kan når som helst koble fra din LinkedIn-konto under Innstillinger i appen.</li>
-      </ul>
-
-      <h2>3. Android systemtillatelser</h2>
-      <p>For å fungere automatisk i bakgrunnen ber Vane om to spesifikke Android-tillatelser:</p>
-      <ul>
-        <li><strong>Tilgjengelighetstjeneste (AccessibilityService):</strong> Brukes utelukkende til å oppdage når en overvåket app har vært i aktiv bruk over et valgt tidsintervall, samt til å låse skjermen under planlagt «Ro ned». Innhold i meldinger, passord eller tekst på skjermen leses eller lagres aldri.</li>
-        <li><strong>Vis over andre apper (SYSTEM_ALERT_WINDOW):</strong> Brukes til å vise den flytende Vane-pause popoveren og mørkleggingslaget for innsovning over skjermen din.</li>
-      </ul>
-
-      <h2 id="sletting">4. Konto og sletting av data</h2>
-      <p>Vane krever ingen registrering, og vi lagrer ingen brukerkontoer på servere. Du har derfor full kontroll over dataene dine direkte på enheten:</p>
-      <ul>
-        <li><strong>Koble fra LinkedIn:</strong> Under Innstillinger i appen kan du koble fra LinkedIn-kontoen din. Den lagrede profilinformasjonen fjernes da fra enheten.</li>
-        <li><strong>Slette lokale data:</strong> Under Innstillinger kan du slette appens lokale minne, eller du kan avinstallere Vane – da slettes alle data appen har lagret på enheten.</li>
-        <li><strong>Tilgang hos LinkedIn:</strong> Du kan også trekke tilbake Vanes tilgang i LinkedIn sine innstillinger under «Data privacy» → «Permitted services».</li>
-      </ul>
-
-      <h2>5. Endringer i personvernerklæringen</h2>
-      <p>Vi kan oppdatere denne personvernerklæringen fra tid til annen. Eventuelle endringer vil bli publisert i appen og på denne siden med ny dato for siste oppdatering.</p>
-
-      <h2>6. Kontakt oss</h2>
-      <p>Hvis du har spørsmål om denne personvernerklæringen eller ditt personvern i Vane, kan du kontakte oss på:</p>
-      <ul>
-        <li><strong>E-post:</strong> <a href="mailto:thosol@mythso.no">thosol@mythso.no</a></li>
-        <li><strong>Nettside:</strong> <a href="https://mythso.no">mythso.no</a></li>
-      </ul>
+      <p><strong>Behandlingsansvarlig:</strong> DATA SOLENG, org.nr. 938 320 357, Åmothellinga 42, 1389 Heggedal. E-post: <a href="mailto:thosol@mythso.no">thosol@mythso.no</a>.</p>
+      <h2>1. Kort fortalt</h2>
+      <p>Vane har ingen annonser og ingen analyseverktøy. Det du legger inn, og det appen måler, lagres på telefonen din. Vi mottar opplysninger om deg bare hvis du velger å koble til LinkedIn. Vi selger ikke opplysninger.</p>
+      <h2>2. Hva appen lagrer på telefonen</h2>
+      <div class="table"><table>
+      <thead>
+      <tr>
+      <th scope="col">Opplysninger</th>
+      <th scope="col">Hva de brukes til</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Vaner, symboler, tidspunkter og eventuelle lenker</td>
+      <td>Vise vanene dine og minne deg på dem</td>
+      </tr>
+      <tr>
+      <td>Fullførte vaner, streak og troféer</td>
+      <td>Vise fremgangen din</td>
+      </tr>
+      <tr>
+      <td>Hvilke apper du har valgt, og når påminnelser er vist</td>
+      <td>Gi påminnelser til riktig tid</td>
+      </tr>
+      <tr>
+      <td>Samlet skjermtid per dag</td>
+      <td>Gi påminnelser om skjermtid</td>
+      </tr>
+      <tr>
+      <td>Innstillinger, også tidene for Ro ned</td>
+      <td>Kjøre appen slik du har valgt</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>Hvis sikkerhetskopiering er slått på i Android, kan telefonen ta med disse opplysningene i sikkerhetskopien på din egen Google-konto. Vi har ikke tilgang til den.</p>
+      <h2>3. LinkedIn (valgfritt)</h2>
+      <p>Du kan koble til LinkedIn for å sammenligne streaks med andre i en gruppe. Innloggingen skjer på LinkedIns egen side, og vi ser ikke passordet ditt. LinkedIn behandler innloggingen etter sin egen personvernerklæring.</p>
+      <p>Når du kobler til, lagrer vi dette på serveren vår:</p>
+      <div class="table"><table>
+      <thead>
+      <tr>
+      <th scope="col">Opplysninger</th>
+      <th scope="col">Hva de brukes til</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Navnet ditt fra LinkedIn</td>
+      <td>Vise deg i gruppen</td>
+      </tr>
+      <tr>
+      <td>En ID fra LinkedIn som er knyttet til Vane</td>
+      <td>Kjenne deg igjen når du logger inn</td>
+      </tr>
+      <tr>
+      <td>Streaken din og dagen den sist økte</td>
+      <td>Vise topplisten</td>
+      </tr>
+      <tr>
+      <td>Hvilken gruppe du er med i</td>
+      <td>Vise riktig gruppe</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>Vi ber ikke om e-postadressen din. Profilbilde og andre profilopplysninger som LinkedIn kan sende med, lagrer vi ikke. Vanene dine, skjermtiden og hvilke apper du bruker, sendes ikke.</p>
+      <p><strong>Hvem ser det:</strong> Bare de som er i samme gruppe som deg, ser navnet og streaken din. Alle som har gruppekoden, kan bli med i gruppen.</p>
+      <p><strong>Grunnlag:</strong> Vi behandler opplysningene fordi du har bedt om tjenesten (personvernforordningen artikkel 6 nr. 1 bokstav b).</p>
+      <p><strong>Hvor lenge:</strong> Til du sletter dem. En innlogging som ikke er brukt på ett år, slutter å virke.</p>
+      <p><strong>Databehandler:</strong> Supabase drifter serveren og databasen for oss. Dataene lagres i Stockholm. Driftslogger kan inneholde IP-adressen din i kort tid.</p>
+      <p>Når du velger å dele en streak, åpnes LinkedIn med en ferdig tekst. Du bestemmer selv om den skal publiseres.</p>
+      <h2>4. Tillatelser</h2>
+      <div class="table"><table>
+      <thead>
+      <tr>
+      <th scope="col">Tillatelse</th>
+      <th scope="col">Hvorfor</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Tilgjengelighetstjeneste</td>
+      <td>Se hvilken app som er åpen, for å vise påminnelser og regne ut skjermtid, og låse skjermen etter Ro ned. Vane leser ikke tekst, passord eller annet innhold på skjermen</td>
+      </tr>
+      <tr>
+      <td>Vis over andre apper</td>
+      <td>Vise påminnelsen og det mørke laget i Ro ned</td>
+      </tr>
+      <tr>
+      <td>Varsler</td>
+      <td>Vise at Ro ned er aktiv, og la deg stoppe den</td>
+      </tr>
+      <tr>
+      <td>Alarmer og påminnelser</td>
+      <td>Starte Ro ned på tidspunktet du har valgt</td>
+      </tr>
+      <tr>
+      <td>Internett</td>
+      <td>Brukes bare til LinkedIn-innloggingen og gruppen</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>Appen ber deg godta bruken av tilgjengelighetstjenesten før du slår den på. Du kan slå av tillatelsene i Android når du vil.</p>
+      <h2 id="sletting">5. Slette opplysninger</h2>
+      <p><strong>På serveren:</strong> Velg <em>Innstillinger → LinkedIn → Koble fra og slett</em>. Da slettes navnet, LinkedIn-ID-en, streaken og gruppeplassen din med en gang. Har du ikke appen lenger, kan du be om sletting på <a href="https://mythso.no/vane/AccountDelete">mythso.no/vane/AccountDelete</a>. Du kan også trekke tilbake tilgangen i innstillingene hos LinkedIn.</p>
+      <p><strong>På telefonen:</strong> Avinstaller appen, eller velg <em>Innstillinger → Apper → Vane → Lagring → Tøm data</em> i Android. Dette sletter ikke det som ligger på serveren. En sikkerhetskopi på Google-kontoen din administrerer du hos Google.</p>
+      <h2>6. Rettighetene dine</h2>
+      <p>Du har rett til innsyn, retting og sletting av personopplysninger vi har om deg. Har du ikke koblet til LinkedIn, har vi normalt ingen. Skriver du til oss på e-post, bruker vi e-posten bare til å svare deg. Du kan klage til Datatilsynet.</p>
+      <h2>7. Barn</h2>
+      <p>Vane er ikke rettet mot barn under 13 år.</p>
+      <h2>8. Endringer</h2>
+      <p>Vi oppdaterer denne siden og datoen øverst hvis noe endres. Vesentlige endringer varsles i appen.</p>
+      <h2>9. Kontakt</h2>
+      <p>DATA SOLENG, <a href="mailto:thosol@mythso.no">thosol@mythso.no</a>, <a href="https://mythso.no">mythso.no</a></p>
     </article>
   </main>
 
